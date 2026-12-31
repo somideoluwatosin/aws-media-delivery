@@ -1,0 +1,4 @@
+boto3
+moto[s3,ssm]>=5
+cryptography>=42
+pytest
